@@ -1,0 +1,13 @@
+# Local secrets (never commit)
+.env
+
+# Build output
+**/target/
+
+# Logs
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/

@@ -1,0 +1,14 @@
+{
+  "properties": [
+    {
+      "name": "services.user.base-url",
+      "type": "java.lang.String",
+      "description": "Base URL for User Service."
+    },
+    {
+      "name": "services.restaurant.base-url",
+      "type": "java.lang.String",
+      "description": "Base URL for Restaurant Service."
+    }
+  ]
+}
